@@ -6,7 +6,6 @@ class LoggingStateManager<S> implements StateManager<S> {
 
   LoggingStateManager(this._delegate);
 
-  // Expose the delegate for backend detection
   StateManager<S> get delegate => _delegate;
 
   @override

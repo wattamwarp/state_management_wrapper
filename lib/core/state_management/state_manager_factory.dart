@@ -30,7 +30,6 @@ class StateManagerFactory {
         break;
     }
 
-    // Optionally wrap with logging - can be controlled by a flag
     return LoggingStateManager<S>(manager);
   }
 }

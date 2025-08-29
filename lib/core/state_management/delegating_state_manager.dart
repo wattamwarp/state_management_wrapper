@@ -10,10 +10,8 @@ abstract class DelegatingStateManager<S> implements StateManager<S> {
     required S initial,
   }) : _delegate = StateManagerFactory.create<S>(backend, initial);
 
-  // Automatically expose the delegate for backend detection
   StateManager<S> get delegate => _delegate;
 
-  // Delegate all StateManager methods to the backend
   @override
   S get state => _delegate.state;
 
